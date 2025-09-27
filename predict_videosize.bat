@@ -72,7 +72,7 @@ echo =====================================
 echo.
 
 set STARTTIME=%time%
-ffmpeg -y -i "sample.mp4" %EXTRA% -crf %CRF% -an "%OUTFILE%" -hide_banner -loglevel error
+ffmpeg -y -i "sample.mp4" %EXTRA% -crf %CRF% -c:a copy "%OUTFILE%" -hide_banner -loglevel error
 set ENDTIME=%time%
 
 REM === Calculate encoding time ===
